@@ -224,7 +224,7 @@ if ($is404) {
             <h2><a class="read-more" href="/<?= $fullUrl ?>"><?= $filename ?></a></h2>
         </div>
         <?php } ?>
-        <hr><p id="footer"><a href="/about">About & Contact</a> | <a href="https://github.com/aajonusnet/aajonusnet">GitHub</a> | <a href="https://archive.org/details/aajonusnet">Internet Archive</a> | <a href="https://t.me/aajonus">Telegram</a> | <a href="https://notebooklm.google.com/notebook/6971430c-737f-4620-9d51-3b9ede4bf216">NotebookLM</a></p>
+        <hr><p id="footer"><a href="/about">About & Contact</a> | <a href="https://github.com/aajonusnet/aajonusnet">GitHub</a> | <a href="https://archive.org/details/aajonusnet">Internet Archive</a> | <a href="https://t.me/aajonus">Telegram</a> | <a href="https://notebook.google.com/notebook/6971430c-737f-4620-9d51-3b9ede4bf216">Gemini Notebook</a></p>
         </div>
     <div id="results"></div>
     </main>

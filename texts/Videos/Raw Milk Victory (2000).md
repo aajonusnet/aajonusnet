@@ -4,7 +4,7 @@
 
 Transcribed by Aajonus.net & Rawmeatgang
 
-After 8 rallies in 3 years, in spring of 2000, Aajonus was able to take the health department to the Board of Supervisors to free raw milk.
+After 8 rallies in 3 years, in March 2001, Aajonus was able to take the health department to the Board of Supervisors to free raw milk.
 
 [outside]
 

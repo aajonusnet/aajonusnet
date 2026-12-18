@@ -3737,7 +3737,7 @@ Here is a document Aajonus used to keep raw milk legal in California.
 
 It literally wins in court, and got head of LA health department fired.
 
-https://aajonus.net/docs/petition_and_report_in_favor_of_natural_milk.pdf?fbclid=PAZXh0bgNhZW0CMTEAAaab4tIWdV93eGtIlT-YhDgvywmFuuDA7nShkl9f4udoK-CEbf-hINihQDY_aem_968955UAClnXKQEiorwQfQ
+https://aajonus.net/docs/petition_and_report_in_favor_of_natural_milk.pdf
 
 Another link
 

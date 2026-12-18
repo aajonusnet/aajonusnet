@@ -2,7 +2,7 @@
 
 @[Source](https://archive.org/details/aajonus-jaina-dadia-interview)
 
-Date: 2012
+Date: 31 May 2012
 
 Note: World Health Radio (UK based radio) closed in 2019. Jaina moved to her own show named "Health Paradigm".
 

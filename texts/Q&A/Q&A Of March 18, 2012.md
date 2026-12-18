@@ -2,6 +2,8 @@
 
 Transcribed by Aajonus.net & Rawmeatgang
 
+Location: Carlsbad, CA
+
 A: And those permits, no written permit, only permission verbally. And the guy who was in charge of Malibu at the time said I gave them permission. But because it wasn't written in writing, they said, well, [unintelligible]. Okay.
 
 Q: Oh, start with her.

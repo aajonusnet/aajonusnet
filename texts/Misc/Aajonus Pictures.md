@@ -84,12 +84,19 @@ Dick (Aajonus), Dave, Doug:
 
 ![[aajonus_36.jpg]]
 
+In Los Angeles Autumn 2010:
+
 ![[aajonus_37.jpg]]
+
 ![[aajonus_38.jpg]]
 ![[aajonus_39.jpg]]
 ![[aajonus_40.jpg]]
 ![[aajonus_41.jpg]]
+
+Aajonus and Vernon Hershberger:
+
 ![[aajonus_42.jpg]]
+
 ![[aajonus_43.jpg]]
 ![[aajonus_44.jpg]]
 ![[aajonus_45.jpg]]
@@ -128,6 +135,22 @@ Interview with C'esca Lawrence:
 
 ![[aajonus_cesca.jpg]]
 
+In Venice Beach California:
+
+![[aajonus_70.jpg]]
+![[aajonus_71.jpg]]
+
+![[aajonus_72.jpg]]
+![[aajonus_73.jpg]]
+
+Aajonus wearing mask in airplane (photoshopped):
+
+![[aajonus_74.jpg]]
+
+Aajonus Letterhead:
+
+![[aajonus_letterhead.png]]
+
 Aajonus Drawings:
 
 ![[aajonus_drawing1.jpg]]
@@ -138,5 +161,7 @@ Aajonus Drawings:
 ![[rawesome_sign.jpg]]
 ![[primaldiet.jpg]]
 ![[primaldietnewsletter.jpg]]
+![[rtchf_header.jpg]]
 ![[bookcover_wwtl.jpg]]
+![[bookcover_wwtl2.jpg]]
 ![[bookcover_recipes.jpg]]

@@ -30,7 +30,28 @@ I knew I had to sustain myself by eating the stingray, to protect my blood strea
 
 Within 48 hours of the injections, the bumps took several forms. All were 1-2 millimeters in diameter, about 30 of them. Some raised itchy bumps that I could scratch off and would ooze fluid that turned crystalline, or bleed. Most discharged crystalline grains the size of table salt but grayish, grayish yellow and grayish light amber. I used the magnifying glass in my 82-tools Swiss Army knife that I carry everywhere to examine them. When I returned to the hotel, I used my miniature microscope. The crystalline grains were mostly smooth-edged, as if they were molded into alluvial-shaped plastic. PLASTIC!
 
-[Show photo 1](/imgs/pdn17_image-1.jpg)
+[Show collage 1](/imgs/pdn17_image-1.jpg)
+
+<details markdown="1">
+<summary>Show full size photo set 1</summary>
+
+![Photo 1](pdn17_image-1-1.jpg)
+
+![Photo 2](pdn17_image-1-2.jpg)
+
+![Photo 3](pdn17_image-1-3.jpg)
+
+![Photo 4](pdn17_image-1-4.jpg)
+
+![Photo 5](pdn17_image-1-5.jpg)
+
+![Photo 6](pdn17_image-1-6.jpg)
+
+![Photo 7](pdn17_image-1-7.jpg)
+
+![Photo 8](pdn17_image-1-8.jpg)
+
+</details>
 
 There was no way to discern what was in those injections without evidence in those hypodermics. I did not know how long it would take me to discharge those poison and if I would survive the process. What were the intentions of the injections?
 
@@ -52,7 +73,56 @@ At the hotel, I applied lime juice as an antiseptic and detoxifier of the toxic 
 
 I tried to write my next newsletter but I could not focus. I seemed to have returned to my autistic fog in which I had suffered as a child, adolescent and young adult. I could speak and communicate well but when it came to writing, I was an idiot again. The harder I tried to focus, the worse my concentration. I could write one or two paragraphs and poof, my mind would fog, blur and haze into not remembering anything I had just written. I was very frustrated and angry at my assailants.
 
-[Show photo 2](/imgs/pdn17_image-2.jpg)
+[Show collage 2](/imgs/pdn17_image-2.jpg)
+
+<details markdown="1">
+<summary>Show full size photo set 2</summary>
+
+![Photo 1](pdn17_image-2-1.jpg)
+
+![Photo 2](pdn17_image-2-2.jpg)
+
+![Photo 3](pdn17_image-2-3.jpg)
+
+![Photo 4](pdn17_image-2-4.jpg)
+
+![Photo 5](pdn17_image-2-5.jpg)
+
+![Photo 6](pdn17_image-2-6.jpg)
+
+![Photo 7](pdn17_image-2-7.jpg)
+
+![Photo 8](pdn17_image-2-8.jpg)
+
+![Photo 9](pdn17_image-2-9.jpg)
+
+![Photo 10](pdn17_image-2-10.jpg)
+
+![Photo 11](pdn17_image-2-11.jpg)
+
+![Photo 12](pdn17_image-2-12.jpg)
+
+![Photo 13](pdn17_image-2-13.jpg)
+
+![Photo 14](pdn17_image-2-14.jpg)
+
+![Photo 15](pdn17_image-2-15.jpg)
+
+![Photo 16](pdn17_image-2-16.jpg)
+
+![Photo 17](pdn17_image-2-17.jpg)
+
+![Photo 18](pdn17_image-2-18.jpg)
+
+![Photo 19](pdn17_image-2-19.jpg)
+
+![Photo 20](pdn17_image-2-20.jpg)
+
+![Photo 21](pdn17_image-2-21.jpg)
+
+</details>
+
+
 
 After 4 months of applying mainly honey and coconut cream, my sores began to react allergically to coconut cream and honey. They created more pain and sensitivity rather than less. I changed to using butter and that soothed my many sores as the coconut cream and honey had done previously. I had very little butter so I opted to not eat it anymore but instead use it on my sores. After 4½ months, 80% of the bleeding, seeping and tumorous growths stopped but they were still very sensitive. I was able to wear long pants without severe irritation to my sores. I had to wear silk pants though because other fabrics irritated my leg sores. Most of that time, I had to wear open shoes or no shoes. On August 22, I was presenting my workshop on the patio of a lovely home at Brisbane, Australia when my body decided to finally mass-dump much of the injection poisons into my stomach. I was merely 2½ hours into my lecture when my stomach and back began to ache excruciatingly. I tried to continue by taking 10-15 minutes every 45-60 minutes to assuage the pain by stretching in yoga postures. My tactics worked for about 2 hours and then they didn’t. Finally, I jumping into the very cold swimming pool to possibly numb myself and lectured from the swimming pool.
 
@@ -60,7 +130,26 @@ I was so cold that I was only able to continue in the pool for about 30 minutes 
 
 I went to the other side of the house, being claustrophobic for that day and vomited for 6 hours as much as 7 times an hour. About the 5th hour, I immersed myself in a hot bath with milk, vinegar, Epsom salt and coconut cream. Within 15 minutes in the hot water, my back pain mitigated about 80%, I spent 2 hours in the bath vomiting over the edge into a bucket, and dozing. At 11PM, it was over. I felt very good although exhausted. My stomach felt like I had done 2,000 push ups. I had done so much vomiting, my body lost all fat around my waist and I had washboard abs; not that I cared for them but that was the result. I slept 5 hours and worked from 8AM-10PM the next day without any symptoms or fatigue. Only the sore on my foot seemed worse and more painful.
 
-[Show photo 3](/imgs/pdn17_image-3.jpg)
+[Show collage 3](/imgs/pdn17_image-3.jpg)
+
+<details markdown="1">
+<summary>Show full size photo set 3</summary>
+
+![Photo 1](pdn17_image-3-1.jpg)
+
+![Photo 2](pdn17_image-3-2.jpg)
+
+![Photo 3](pdn17_image-3-3.jpg)
+
+![Photo 4](pdn17_image-3-4.jpg)
+
+![Photo 5](pdn17_image-3-5.jpg)
+
+![Photo 6](pdn17_image-3-6.jpg)
+
+![Photo 7](pdn17_image-3-7.jpg)
+
+</details>
 
 I arrived home at Malibu, California September 5. My body was delighted to get as much butter as I could consume and apply to my legs, arms and back. All of the bleeding from my right knee ceased within a week of my return but all of the skin was still sensitive and a little sore. For several weeks, I was unable to take hot baths because of the sores but used hot-water bottles to help me perspire.
 
@@ -74,6 +163,6 @@ However, I spoiled the plot, if there was one, when I awakened and found men inj
 
 I hope that my ability to write with clarity and relative ease returns soon so that I may get current with my newsletters. Have a wonderful holiday season. I wish you wellness from the tropics where I will spend my next few months, further recuperating.
 
-[Show photo 4](/imgs/pdn17_image-4.jpg)
+[Show final photo](/imgs/pdn17_image-4.jpg)
 
 If any of you know anyone who takes a vaccine and wants help, I suggest that you note the things I utilized and foods I consumed to help survive through my injection assault and poisoning. Usually, only military personnel get more than one flu vaccine at once. If what they gave me was the three flu shots they want everyone else in the world to get straddle over several weeks, people are going to be less affected as quickly as I was but probably worse if they do not know what is coming for them and what to do.

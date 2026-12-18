@@ -2,7 +2,7 @@
 
 Transcribed by Aajonus.net & Rawmeatgang
 
-Location: Chicago
+Location: Homer Glen, IL, Chicago
 
 Q: In ten years, 80% will be dead. And, well, so life grinds on. They got me on the drugs, which arrested this sudden progression. But it's not going away by any stretch. So I tried an amalgam removal, another mercury thing, and it had no effect. And then I see a book review of this, Aajonus Vonderplanitz, at Dr. Weston Price's website. And they're saying it has some remarkable results. A lot of people are squeamish about his regimen, raw foods and particularly raw meat. And I said, hey, I'm looking for radical ideas. And so about a year and a half mark, I started on it, particularly the raw meat. And somewhere two or three weeks later, most of the symptoms are gone, just like that. And I had just been to my regular cardiologist. This is up on the west side. And he said, well, him, he said it would be lifelong. And then I went to a super expert up in Arlington Hospital. And he said, so is this, do people heal from this? He had to think about it a while. And I can hear him saying, well, if I said no, that's pretty negative. So I said, like, how often? Oh, 10%. I think he made that up. So then all of a sudden, in fact, it was the two-week mark when I left that appointment. And so anyway, it was gone. And I told my regular cardiologist what had transpired and couldn't get it done. And, you know, a lot of people are squeamish about rubbing. And as I've told people, I would say three out of four, rub me good. But anyway, that's my testimony. It's just dramatic.
 

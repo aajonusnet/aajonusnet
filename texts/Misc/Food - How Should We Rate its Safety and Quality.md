@@ -1,4 +1,6 @@
-@[Source](https://primaldiet.net/aajonus-food-safety-and-quality/)
+@[Source](https://web.archive.org/web/20120430205539/http://www.wewant2live.com/2012/04/27/rawesome-raw-milk-truth/)
+
+Date: 27 April 2012
 
 Hi, healthy-food lovers,
 

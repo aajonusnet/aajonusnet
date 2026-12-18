@@ -28,6 +28,6 @@ https://freelibrary.ru/bookread/287574-aleksandr-ugolev-teoriya-adekvatnogo-pita
 
 https://ouci.dntb.gov.ua/en/works/7XBQWaMl/
 
+Theory of Adequate Nutrition Book (Page 19-21):
 https://kntu-tk.narod.ru/doc/ugolev.pdf
-
 

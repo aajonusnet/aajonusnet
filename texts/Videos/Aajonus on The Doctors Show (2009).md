@@ -2,7 +2,7 @@
 
 @[Video Source](https://archive.org/details/aajonus-on-the-doctors-show-2012)
 
-Date: 2012
+Date: 27 January 2009 - confirmed [@here](https://web.archive.org/web/20110927125421/https://wewant2live.blogspot.com/2009/01/aajonus-is-on-tv-on-monday-not-tuesday.html).
 
 "Extreme Health Trends; Raw Meat Diet"
 

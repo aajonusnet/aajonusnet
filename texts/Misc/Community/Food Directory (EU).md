@@ -145,8 +145,64 @@ Pork Meat 🐷 (Berkshire x Duroc)
 
 > At around three years of age, the cattle reach their slaughter weight. We refrain from any form of medication, and we are also a **vaccine-free farm**.
 
-
 https://www.charolais-neuwulmstorf.bio/
+
+
+**La Ferme des Caprices de Sidonie** - France 🇫🇷
+
+Cow Meat 🐮 (Salers)
+
+- No vaccines ✅
+- No antibiotics ✅
+- Fresh (not frozen) ⚠️ Ask before ordering
+
+
+- Grass-fed / Pasture raised for more than 9 months per year ✅
+- Pastures receive no chemical treatments ✅
+- Cattle retain their horns ✅
+- ⚠️ Local delivery or collection from the farm
+
+> The meat we offer is guaranteed WITHOUT ANTIBIOTICS and WITHOUT VACCINES.
+
+https://www.lafermedescapricesdesidonie.com/grossiste-boeuf-chateau-thierry-02/
+
+**Le Petit Marché d’Auvergne** - France 🇫🇷 (ships throughout France)
+
+Calf Meat 🐮 (Salers Broutard)
+
+- No vaccines ✅
+- No antibiotics ✅
+- No growth hormones ✅
+- GMO-free ✅
+- Grass-fed ✅
+- Fed farm-produced forage ✅
+- No silage ✅
+- Pasture raised at 1,200 to 1,400 metres ✅
+- Raised with and suckled by the mother until 6 to 8 months ✅
+- ⚠️ Aged for 15 days
+- ⚠️ Vacuum-packed
+- ⚠️ Confirm whether delivered fresh or previously frozen
+
+> All our meats are guaranteed GMO-free. The herds are raised in mountain areas, fed grass and farm-produced forage, without silage, vaccines or antibiotics.
+
+https://www.lepetitmarchedauvergne.fr/produit/colis-de-veau-broutard-race-salers-fermier/
+
+**La Ferme de Lignières** - France 🇫🇷
+
+Cow Meat 🐮 (Charolais)
+
+- No vaccines ✅
+- No antibiotics ✅
+- No medications or chemical products ✅
+- GMO-free ✅
+- Grass-fed ✅
+- Direct sale from the farm
+
+> Since 2008, La Ferme de Lignières in Burgundy has raised Charolais cattle without GMOs, vaccines, antibiotics or chemical products.
+
+https://fermesdavenir.org/fermes/la-ferme-de-lignieres
+
+https://www.la-ferme-de-lignieres.net/
 
 **Corte Preziosa** - Italy 🇮🇹
 
@@ -242,6 +298,19 @@ https://www.bottegacremonese.it/it/formaggi-del-territorio-cremonese/94-93-panne
 
 https://famigliagastaldello.it/it/prodotti/formaggi/pannerone-di-lodi-1162b1-ita.php
 
+https://www.caseificiocarena.it/il-pannerone/
+
+**Giuncata dei Monti Reatini** - Italy 🇮🇹
+Cow Cheese (sometimes mixed Goat and Cow)
+
+- Unsalted ✅
+- Made from Raw Milk ✅
+- Raw Paste ✅
+- Never goes above 38C ✅
+- ⚠️ Likely fed soy
+- ⚠️ Cows are vaccinated/dewormed
+
+https://www.fondazioneslowfood.com/it/presidi-slow-food/giuncata-dei-monti-reatini/
 
 **Su Caggittu de crabittu, Caglio di Capretto, Callu 'e crabittu (Sardegna)** - Italy 🇮🇹
 Goat RENNET

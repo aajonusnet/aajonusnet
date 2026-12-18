@@ -1,3 +1,7 @@
+@[Source](https://web.archive.org/web/20130904023302/http://www.wewant2live.com/2013/07/26/rawesome-trial-outcome-summarized-aajonus/)
+
+Date: 26 July 2013
+
 REQUEST for ex-RAWESOME members:  Please, all of you who heard James Stewart state that all of the foods in Rawesome were all raw and organic, or all of the food from HFF was organic without soy or chemicals, please email me asap. There were 1,200 of you that told me in person, on phone calls and emails over the last 3 years. I would like to receive your confirmation again in your email. Discover why below. Thank you.
 
 Hi, health-giving food lovers,

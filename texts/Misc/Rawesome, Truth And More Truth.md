@@ -1,4 +1,6 @@
-@[Source](https://dev.primaldiet.net/rawesome-raw-milk-truth/)
+@[Source](https://web.archive.org/web/20120718000834/http://www.wewant2live.com/2012/04/27/rawesome-raw-milk-truth/)
+
+Date: 27 April 2012
 
 ### Trying to Resolve the Rawesome Problem
 

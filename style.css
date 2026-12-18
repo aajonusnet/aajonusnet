@@ -159,6 +159,9 @@ video {
 pre, code {
   white-space: pre-wrap;
 }
+details {
+  margin-bottom: 1em;
+}
 #content p {
   margin-top: 0;
 }

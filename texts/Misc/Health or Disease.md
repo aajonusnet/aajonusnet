@@ -1,4 +1,6 @@
-@[Source](https://dev.primaldiet.net/healthy-disease/)
+@[Source](https://web.archive.org/web/20010217141622/http://www.karlloren.com/Diabetes/p73.htm)
+
+Date: 1998 - confirmed [@here](/charlie-donham-interview?pos=43025&s=magazine)
 
 ### HEALTH OR DISEASE, DO WE HAVE A CHOICE?
 
@@ -11,8 +13,8 @@ selling books on diet and nutrition, said of Aajonus work and book entitled We
 Want To Live, Revolutionary! This is an exciting book. An important
 book. Aajonus was given 3 months to live after he was diagnosed and treated
 for the deadliest cancer Multiple Myeloma (cancers of the blood and bone).
-That was 30 years ago. Now, he looks at least 20 years younger than his age
-61, muscular, radiantly healthy, doesn't exercise and has the clearest blue
+That was 30 years ago. Now, he looks at least 10 years younger than his age
+51, muscular, radiantly healthy, doesn't exercise and has the clearest blue
 eyes. His book tells how he and thousands of others reversed their diseases
 and achieved mental clarity with diet. Unlike most nutritionists who focus on
 nutritional supplementation, Aajonus is one who has concluded from his

@@ -1,4 +1,6 @@
-@[Source](https://primaldiet.net/investigating-chemtrails/)
+@[Source](https://web.archive.org/web/20060222033901/http://www.mayanmajix.com/art2152.html)
+
+Date: December 2005
 
 by Aajonus Vonderplanitz
 

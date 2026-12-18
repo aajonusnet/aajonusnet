@@ -2,6 +2,8 @@
 
 Transcribed by Aajonus.net & Rawmeatgang
 
+Location: Carlsbad, CA
+
 Q: I guess my biggest concern now is [unintelligible]. If there′s any suggestions, maybe. I wouldn't like to root canal it. [unintelligible]
 
 A: Is it a molar?

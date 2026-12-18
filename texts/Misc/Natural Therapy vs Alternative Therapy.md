@@ -1,4 +1,6 @@
-@[Source](https://dev.primaldiet.net/natural-therapy-real-data-for-a-case-history/)
+@[Source](https://web.archive.org/web/20130206112029/http://www.wewant2live.com/2012/08/31/natural-therapy-real-data-for-a-case-history/)
+
+Date: 29 August 2012
 
 ### Natural Therapy vs. Alternative But Not Natural - A Live Example by Aajonus
 

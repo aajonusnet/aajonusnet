@@ -1,4 +1,6 @@
-@[Source](https://dev.primaldiet.net/rawesome-data-comes-to-light-poisonous-chickens-eggs-etc/)
+@[Source](https://web.archive.org/web/20120729025258/http://www.wewant2live.com/rawesome-data-comes-to-light-poisonous-chickens-eggs-etc/)
+
+Date: 7 June 2012
 
 ### Aajonus (creator of Right To Choose Healthy Food) Vonderplanitz' response to Mike Adams 'Health Ranger' accusations and misreports:
 
